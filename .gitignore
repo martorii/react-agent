@@ -61,3 +61,6 @@ Thumbs.db
 
 # Streamlit
 .streamlit/
+
+# Files
+**.pdf

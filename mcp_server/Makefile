@@ -59,6 +59,7 @@ build:
 run: build stop
 	$(call log,Starting container $(CONTAINER_NAME))
 	docker run -d \
+		--env-file .env \
 		--name $(CONTAINER_NAME) \
 		$(PORT_ARGS) \
 		$(ENV_ARGS) \

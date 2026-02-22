@@ -1,0 +1,20 @@
+[project]
+name = "frontend"
+version = "0.1.0"
+description = "A ChatGPT-like frontend using Streamlit"
+dependencies = [
+    "streamlit>=1.30.0",
+    "requests>=2.31.0",
+    "pdfplumber",
+    "pypdf",
+    "Pillow",
+    "python-dotenv",
+    "logger",
+]
+
+[tool.uv]
+package = true
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
